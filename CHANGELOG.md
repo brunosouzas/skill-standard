@@ -2,7 +2,7 @@
 
 All notable changes to the specification. The format follows [Keep a Changelog](https://keepachangelog.com/), and the version follows [SemVer](https://semver.org/).
 
-## [0.1.2] - 2026-12-09
+## [0.2.0] - 2026-12-09
 
 ### Changed
 

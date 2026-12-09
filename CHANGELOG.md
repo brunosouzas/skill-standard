@@ -2,6 +2,12 @@
 
 All notable changes to the specification. The format follows [Keep a Changelog](https://keepachangelog.com/), and the version follows [SemVer](https://semver.org/).
 
+## [0.1.1] - 2026-12-09
+
+### Changed
+
+- Status lines of AGT-1, STR-4 and STR-5 now say exactly what stackledger reports: which ID an agent's missing field carries, how manifests over 1 MiB are reported, and that `.stackledgerignore` is scanned for secrets. No rule text changed.
+
 ## [0.1.0] - 2026-12-09
 
 ### Added

@@ -2,7 +2,7 @@
 
 A format standard for agent skills: one way to write the frontmatter, names, descriptions, relations, rules files, agents and plugin marketplaces of a skill set, so that every skill of an owner reads the same and a tool can check it. [stackledger](https://github.com/brunosouzas/stackledger) is the reference checker.
 
-Status: **0.1.0**, pre-1.0 (rules may still change in a minor version), see [CHANGELOG.md](CHANGELOG.md).
+Status: **0.1.1**, pre-1.0 (rules may still change in a minor version), see [CHANGELOG.md](CHANGELOG.md).
 
 | What | Where |
 |---|---|

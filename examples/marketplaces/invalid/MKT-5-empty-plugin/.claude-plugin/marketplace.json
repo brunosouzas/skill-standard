@@ -1,0 +1,7 @@
+{
+  "name": "northwind-skills",
+  "plugins": [
+    { "name": "writing", "source": "./plugins/writing" },
+    { "name": "empty", "source": "./plugins/empty" }
+  ]
+}

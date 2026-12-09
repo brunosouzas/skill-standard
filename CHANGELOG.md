@@ -2,6 +2,12 @@
 
 All notable changes to the specification. The format follows [Keep a Changelog](https://keepachangelog.com/), and the version follows [SemVer](https://semver.org/).
 
+## [0.1.2] - 2026-12-09
+
+### Changed
+
+- FM-4 allows one tool field, Claude Code's `disable-model-invocation`, which a set uses on purpose to keep a skill for a person to load. stackledger 0.18.0 no longer warns on it.
+
 ## [0.1.1] - 2026-12-09
 
 ### Changed

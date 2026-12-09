@@ -3,9 +3,9 @@
 # invalid example does what its EXPECT file says: "error RULE" (exactly one error and no warning),
 # "warning RULE" (exactly one warning, no error) or "unchecked RULE" (no problem: a rule the tool does not
 # check yet). Run from anywhere; needs Node.js 22.12 or later.
-#   STACKLEDGER_VERSION=0.16.0 scripts/check.sh
+#   STACKLEDGER_VERSION=0.18.0 scripts/check.sh
 set -u
-version="${STACKLEDGER_VERSION:-0.16.0}"
+version="${STACKLEDGER_VERSION:-0.18.0}"
 root="$(cd "$(dirname "$0")/.." && pwd)"
 failures=0
 

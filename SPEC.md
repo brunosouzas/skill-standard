@@ -1,6 +1,6 @@
 # Skill standard: specification
 
-Version: **0.1.0 (draft)**. See [CHANGELOG.md](CHANGELOG.md).
+Version: **0.1.0**. See [CHANGELOG.md](CHANGELOG.md).
 
 This document defines a **format** for agent skills and the sets they live in: frontmatter, names, descriptions, relations, rules files, agents, plugin marketplaces and folder structure. It does not define a review or versioning process for skills.
 

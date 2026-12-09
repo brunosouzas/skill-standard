@@ -1,0 +1,7 @@
+{
+  "name": "northwind-skills",
+  "plugins": [
+    { "name": "writing", "source": "./plugins/writing" },
+    { "name": "external", "source": { "source": "url", "url": "https://example.com/northwind/external-plugin.git" } }
+  ]
+}

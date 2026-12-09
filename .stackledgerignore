@@ -1,0 +1,2 @@
+# The invalid examples break a rule on purpose; the valid ones are checked by scripts/check.sh.
+examples/*/invalid/*
